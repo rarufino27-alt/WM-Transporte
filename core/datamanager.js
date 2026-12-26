@@ -4,7 +4,6 @@ const DataManager = {
 
   arquivos: [
 
-    "./data/Padaria-de-Gilberto-Cruzeiro.json",
     "./data/aguia-american-club-br-101.json",
     "./data/bairro-baixo.json",
     "./data/bairro-alto.json",

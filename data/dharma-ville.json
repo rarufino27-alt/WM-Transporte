@@ -203,7 +203,7 @@
 { "origem": "Loteamento DHARMA VILLE", "destino": "Porto de Suape Dexco (Pedágio Incluso)", "valor": 51.99, "regiao": "Cabo" },
 { "origem": "Loteamento DHARMA VILLE", "destino": "Porto de Suape Pamesa (Pedágio Incluso)", "valor": 51.99, "regiao": "Cabo" },
 { "origem": "Loteamento DHARMA VILLE", "destino": "Porto de Suape Estaleiro (Pedágio Incluso)", "valor": 71.99, "regiao": "Cabo" },
-{ "origem": "Loteamento DHARMA VILLE", "destino": "Porto de Suape Refinaria LESTE (Pedágio Incluso)", "valor": 61.99, "regiao": "Cabo" },
+{ "origem": "Loteamento DHARMA VILLE", "destino": "Porto de Suape Refinaria LESTE (Pedágio Incluso)", "valor": 69.99, "regiao": "Cabo" },
 { "origem": "Loteamento DHARMA VILLE", "destino": "Porto de Suape SuperGas (Pedágio Incluso)", "valor": 71.99, "regiao": "Cabo" },
 { "origem": "Loteamento DHARMA VILLE", "destino": "Porto de Suape Ultragás (Pedágio Incluso)", "valor": 71.99, "regiao": "Cabo" },
 { "origem": "Loteamento DHARMA VILLE", "destino": "Porto de Suape Liquigás (Pedágio Incluso)", "valor": 71.99, "regiao": "Cabo" },
@@ -232,15 +232,15 @@
 { "origem": "Loteamento DHARMA VILLE", "destino": "Barreiros", "valor": 176.99, "regiao": "Cabo" },
 { "origem": "Loteamento DHARMA VILLE", "destino": "São José da Coroa Grande", "valor": 201.99, "regiao": "Cabo" },
 
-{ "origem": "Loteamento DHARMA VILLE", "destino": "Curcurana", "valor": 41.99, "regiao": "Cabo" },
+{ "origem": "Loteamento DHARMA VILLE", "destino": "Curcurana", "valor": 44.99, "regiao": "Cabo" },
 { "origem": "Loteamento DHARMA VILLE", "destino": "Barra de Jangada", "valor": 46.99, "regiao": "Cabo" },
 { "origem": "Loteamento DHARMA VILLE", "destino": "Barra de Jangada-Mercado Leve Mais", "valor": 46.99, "regiao": "Cabo" },
 { "origem": "Loteamento DHARMA VILLE", "destino": "Barra de Jangada-UPA24h", "valor": 46.99, "regiao": "Cabo" },
 { "origem": "Loteamento DHARMA VILLE", "destino": "Barra de Jangada-Terminal de Ônibus", "valor": 46.99, "regiao": "Cabo" },
 { "origem": "Loteamento DHARMA VILLE", "destino": "Barra de Jangada-Marinas", "valor": 46.99, "regiao": "Cabo" },
-{ "origem": "Loteamento DHARMA VILLE", "destino": "Sotave", "valor": 41.99, "regiao": "Cabo" },
-{ "origem": "Loteamento DHARMA VILLE", "destino": "Comportas", "valor": 41.99, "regiao": "Cabo" },
-{ "origem": "Loteamento DHARMA VILLE", "destino": "Vitarella", "valor": 43.99, "regiao": "Cabo" },
+{ "origem": "Loteamento DHARMA VILLE", "destino": "Sotave", "valor": 44.99, "regiao": "Cabo" },
+{ "origem": "Loteamento DHARMA VILLE", "destino": "Comportas", "valor": 44.99, "regiao": "Cabo" },
+{ "origem": "Loteamento DHARMA VILLE", "destino": "Vitarella", "valor": 44.99, "regiao": "Cabo" },
 { "origem": "Loteamento DHARMA VILLE", "destino": "cajueiro Seco", "valor": 46.99, "regiao": "Cabo" },
 { "origem": "Loteamento DHARMA VILLE", "destino": "Cajueiro Seco-T.i", "valor": 46.99, "regiao": "Cabo" }  
   
